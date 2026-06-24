@@ -1,0 +1,9 @@
+{
+  "id": "JCY-Diary-Prev-Link",
+  "name": "JCY-Diary-Prev-Link",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "创建新日记时，自动在文档属性中添加「上一篇日记」链接。",
+  "author": "ChongYang",
+  "isDesktopOnly": false
+}
